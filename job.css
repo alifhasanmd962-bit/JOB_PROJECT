@@ -1,0 +1,90 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+body{
+    	background-color: #aa9249;
+}
+.job_container{
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: rgb(227, 219, 219);
+    border: 2px 2px 2px 2px wheat;
+    border-radius: 20px;
+    margin-top: 50px;
+    padding-top: 100px;
+    
+}
+.header{
+   text-align: center;
+   font-size: 25px;
+}
+span{
+    font-size: 30px;
+    color: chocolate;
+}
+.form_container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px,2fr));
+    
+}
+.contact{
+    display:flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-left: 50px;
+    padding: 10px;
+}
+
+
+label {
+    font-size: 25px;
+}
+input{
+    font-size: 25px;
+    padding: 15px;
+    border-radius: 20px;
+    
+}
+.from{
+   padding: 50px;
+}
+textarea{
+    font-size: 28px;
+    border-radius: 20px;
+}
+
+select{
+    font-size: 25px;
+    padding: 15px;
+    border-radius: 20px;
+    color: rgb(139, 132, 123);
+
+}
+button{
+    justify-content: end;
+    align-self: flex-end;
+    margin-top: 80px;
+    padding: 25px;
+    font-size: 25px;
+    background-color: red;
+    color: white;
+    outline-color: yellow;
+    border-radius: 20px;
+
+}
+button:hover{
+    background-color: black;
+    color: brown;
+    outline-color: blue;
+}
+input:focus{
+    outline-color: red;
+}
+
+textarea:focus{
+    outline-color: red;
+}
